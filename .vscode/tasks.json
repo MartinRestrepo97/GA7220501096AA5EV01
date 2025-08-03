@@ -1,0 +1,12 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "shell",
+			"label": "Abrir proyecto PHP en MAMP",
+			"command": "open -a \"/Applications/MAMP/MAMP.app\"",
+			"group": "build",
+			"isBackground": false
+		}
+	]
+}
