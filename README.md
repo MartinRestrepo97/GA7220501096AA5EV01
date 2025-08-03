@@ -11,10 +11,15 @@ Este proyecto implementa un servicio web básico en PHP para el registro de usua
   - Formulario para ingresar nombre y correo electrónico.
   - Al enviar el formulario, los datos se almacenan en la base de datos `registro`, tabla `datos`.
   - Mensajes de éxito o error según el resultado.
+  ![Logo mysql](logo-01.png)  
 - **Inicio de sesión:**
   - (Por implementar) Formulario para ingresar usuario y contraseña.
   - Verificación de credenciales contra la base de datos.
   - Mensaje de autenticación satisfactoria o error.
+  ![Logo url](logo-001.png) 
+  ![Logo formulario](logo-02.png) 
+  ![Logo formulario error campos sin datos](logo-03.png) 
+  ![Logo formulario succefuly campos con datos](logo-04.png) 
 
 ### Estructura de Archivos
 - `index.php`: Formulario de registro y punto de entrada principal.
